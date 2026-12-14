@@ -24,3 +24,6 @@ tr:nth-child(even) td{background:#f8fafc}
 .author img{width:64px;height:64px;border-radius:50%;object-fit:cover}
 footer{border-top:1px solid #e2e8f0;margin-top:44px;padding-top:16px;font-size:.85rem;color:#64748b}
 @media(max-width:640px){.hero h1{font-size:1.6rem}}
+.disc{font-size:.85rem;color:#64748b;margin:18px 0 0}
+.tw{overflow-x:auto}table{min-width:560px}
+@media(max-width:720px){nav{flex-wrap:wrap}}
