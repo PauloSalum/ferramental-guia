@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paulosalum.github.io/ferramental-guia/sitemap.xml
